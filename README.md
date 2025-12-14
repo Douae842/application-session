@@ -1,2 +1,2 @@
-# douae-aterbi
-application session en .NET
+# application-session
+Application Session (.NET)
